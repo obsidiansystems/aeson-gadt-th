@@ -1,5 +1,9 @@
 # Revision history for aeson-gadt-th
 
+## Unreleased
+
+* Allow aeson 2.3
+
 ## 0.2.5.4 - 2025-01-18
 
 * Loosen version bounds
